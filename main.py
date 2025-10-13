@@ -7,10 +7,9 @@ from src.FLProcess.FLUtil import weighted_average
 from src.FLProcess.FlowerClient import FlowerClient
 from src.NN.NNConfig import get_nn
 from src.dataset.dataLoaderFactory import generate_data_loaders
-from src.dataset.datasetStrategy import poison_strategy_with_non_iid_split, poison_strategy_for_multi_label_split
+from src.dataset.datasetStrategy import poison_strategy_with_non_iid_split
 from src.poisonDetection.clientAnalysis.strategyFnGeneralAlg import client_analysis_fn_general_alg
 from src.dataset.datasetHandler import non_iid_train_val_separate_split, get_classes
-from src.poisonDetection.clientAnalysis.strategyFnRandomPoison import client_analysis_strategy_fn_random_poison
 from util.constants import NUM_CLIENTS, DEVICE
 
 # from sklearn.metrics import roc_curve, auc

@@ -1,6 +1,5 @@
 venv
 .idea
-#dataset
 .ipynb_checkpoints
 __pycache__
 benchmarking

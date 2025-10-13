@@ -1,5 +1,5 @@
 import torch
-from opacus import privacy_engine, PrivacyEngine
+from opacus import PrivacyEngine
 
 from util.constants import DEVICE
 
