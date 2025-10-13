@@ -1,4 +1,4 @@
-# Hierarchical Federated Learning Poisoning Defence (Anonymized)
+# Hierarchical Federated Learning Poisoning Defence
 
 ## Background
 - **Problem:** Explainable AI (XAI) based federated learning (FL) defences slow down and lose accuracy as the number of clients grows; decentralised deployments demand scalable safeguards.
